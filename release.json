@@ -1,18 +1,21 @@
 {
   "sourceRepository": "https://github.com/ZhangZuyue/unfinished-life-os",
   "sourceBranch": "codex/claude-engineering",
-  "sourceSha": "fd78d37085e353fbf542fb42f24d18c138ba3b5a",
+  "sourceSha": "62bf8694d6657375a7fb04234fa90dc170834aba",
+  "prototypeVersion": "Claude v2 Vision handoff",
+  "prototypeSha": "da132e898ef5e37cc51a46abfff5148b443b0cf87658e5d7aecc3db6b776642b",
   "sha256": {
     "assets/bricolage-grotesque-latin-ext-wght-normal-CcLUaPy7.woff2": "e808f16b56f84dc7933e498cc8a41d4a5cd853adc6eef154584baa5de1008b15",
     "assets/bricolage-grotesque-latin-wght-normal-DLoelf7F.woff2": "a97804dc9fbe5fc972a08018c5eda4dab7ef2346f64c57e61419d05e6de4ea1c",
     "assets/bricolage-grotesque-vietnamese-wght-normal-BUzh504Q.woff2": "33ae5254fa09938c5abef5f1acaf848c0303aa21e3eb5632edb7d434deb3f572",
-    "assets/index-BdVhwGFt.css": "286719ccee86512e0f778f960d1e327a91df0a7ea4bd60a803daaaa282ed3e3c",
-    "assets/index-DKPkEHmk.js": "c9a59c09e07f80a16aa8d6b99fa0302a7e2b2adf57da6af05e86535d642b83c7",
+    "assets/demoData-7PCVxvIB.js": "d9c75657c351f2ec3651abe520b02dde2323b75977646c6fd8340478780b482a",
+    "assets/index-C0Z83iJ3.js": "5c61a58ba3820c104b1595825f54af67aaf9e1bba1805b51b61417573e354dd0",
+    "assets/index-CRl0wPrR.css": "ae4e4e4dcca8af85c5de6f237e3c310e6fad13852800d3e269566c10f160ae52",
     "assets/validation-DWOrZIm_.js": "dfada8054865bd1271cb6e8118cddbfaee2877a935358726da90563f511e126b",
     "icon-192.png": "ffb424c09d4572c4fae5d308de56aa6cfedb9488238bfb8cf4b0acc65423be24",
     "icon-512.png": "52fa4245177b000db59ddc75dbca0fab3e5f0f22734334485465f56e2492204d",
-    "index.html": "5d75a7f89ffadc1bbc17edd4f7777e2c4f203859b7726fdaabd95ff0e15ba3ac",
+    "index.html": "4d8d5015b8fcd3a33b1e019df276fc6dea9d83ea3ede1b319898ec41f530d0e2",
     "manifest.webmanifest": "7f9c3e45698710670482fe1568070dbec1b3b0117464aa02f74da167d0d20e29",
-    "sw.js": "86f514bb57f45bedef7014dba479fa448b5f379ee1a34bffa543f319b4bb9f3e"
+    "sw.js": "ba3184d213f6ace24e687dbe1b5790592df816b9bdc0d34277d7865ca30c6753"
   }
 }
