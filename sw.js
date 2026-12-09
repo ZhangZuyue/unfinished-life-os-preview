@@ -1,5 +1,5 @@
-const version = "e20c132e0cc67f3d3ce8"
-const files = ["index.html","assets/bricolage-grotesque-latin-ext-wght-normal-CcLUaPy7.woff2","assets/bricolage-grotesque-latin-wght-normal-DLoelf7F.woff2","assets/bricolage-grotesque-vietnamese-wght-normal-BUzh504Q.woff2","assets/demoData-TzqXMwQq.js","assets/index-42XIQbW1.js","assets/index-IUAFXIfr.css","assets/rolldown-runtime-Dl_DZoUm.js","assets/validation-DWOrZIm_.js","assets/vendor-Bn_7whEK.js","icon-192.png","icon-512.png","manifest.webmanifest"]
+const version = "7f44a5cdeef2cdeeebc6"
+const files = ["index.html","assets/bricolage-grotesque-latin-ext-wght-normal-CcLUaPy7.woff2","assets/bricolage-grotesque-latin-wght-normal-DLoelf7F.woff2","assets/bricolage-grotesque-vietnamese-wght-normal-BUzh504Q.woff2","assets/demoData-KMGgW23l.js","assets/index-BrBWPhmj.css","assets/index-DOfaOHk2.js","assets/rolldown-runtime-Dl_DZoUm.js","assets/validation-DWOrZIm_.js","assets/vendor-Bn_7whEK.js","icon-192.png","icon-512.png","manifest.webmanifest"]
 const scope = self.registration.scope
 const prefix = 'unfinished-shell:' + scope + ':'
 const cacheName = prefix + version
