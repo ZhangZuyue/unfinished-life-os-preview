@@ -1,5 +1,5 @@
-const version = "7f44a5cdeef2cdeeebc6"
-const files = ["index.html","assets/bricolage-grotesque-latin-ext-wght-normal-CcLUaPy7.woff2","assets/bricolage-grotesque-latin-wght-normal-DLoelf7F.woff2","assets/bricolage-grotesque-vietnamese-wght-normal-BUzh504Q.woff2","assets/demoData-KMGgW23l.js","assets/index-BrBWPhmj.css","assets/index-DOfaOHk2.js","assets/rolldown-runtime-Dl_DZoUm.js","assets/validation-DWOrZIm_.js","assets/vendor-Bn_7whEK.js","icon-192.png","icon-512.png","manifest.webmanifest"]
+const version = "bd13a732387bb1a28923"
+const files = ["index.html","assets/bricolage-grotesque-latin-ext-wght-normal-CcLUaPy7.woff2","assets/bricolage-grotesque-latin-wght-normal-DLoelf7F.woff2","assets/bricolage-grotesque-vietnamese-wght-normal-BUzh504Q.woff2","assets/demoData-CvxAeunS.js","assets/index-CEWfs3g6.js","assets/index-ZxUk5nji.css","assets/rolldown-runtime-Dl_DZoUm.js","assets/validation-DWOrZIm_.js","assets/vendor-Bn_7whEK.js","icon-192.png","icon-512.png","manifest.webmanifest"]
 const scope = self.registration.scope
 const prefix = 'unfinished-shell:' + scope + ':'
 const cacheName = prefix + version
@@ -12,6 +12,11 @@ self.addEventListener('install', event => {
     const cache = await caches.open(cacheName)
     await cache.addAll([...assets].map(url => new Request(url, { cache: 'reload' })))
   })())
+})
+
+// The page asks a waiting release to take over when the user accepts the update prompt.
+self.addEventListener('message', event => {
+  if (event.data?.type === 'skip-waiting') self.skipWaiting()
 })
 
 self.addEventListener('activate', event => {
