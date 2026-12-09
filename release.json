@@ -1,21 +1,21 @@
 {
     "sourceRepository":  "https://github.com/ZhangZuyue/unfinished-life-os",
     "sourceBranch":  "codex/claude-engineering",
-    "sourceSha":  "1cf6cf337a5717139cae64bc6cca1402ecbf3aaf",
+    "sourceSha":  "d290127555b1d73b922ddbc83f17c841860bff5d",
     "prototypeVersion":  "Claude final v14",
     "prototypeSha":  "32820aee7393d6b3224c20de5773f01dae15f006f34e51b5d82d3bb8bb641be9",
     "sha256":  {
                    "assets/bricolage-grotesque-latin-ext-wght-normal-CcLUaPy7.woff2":  "e808f16b56f84dc7933e498cc8a41d4a5cd853adc6eef154584baa5de1008b15",
                    "assets/bricolage-grotesque-latin-wght-normal-DLoelf7F.woff2":  "a97804dc9fbe5fc972a08018c5eda4dab7ef2346f64c57e61419d05e6de4ea1c",
                    "assets/bricolage-grotesque-vietnamese-wght-normal-BUzh504Q.woff2":  "33ae5254fa09938c5abef5f1acaf848c0303aa21e3eb5632edb7d434deb3f572",
-                   "assets/demoData-D98gKhC7.js":  "ddfcc1b0940ca1d8f480c106b80ac8a9ab9f9722e7cfa183dce3bb1608c6d498",
-                   "assets/index-42ptY707.js":  "b41293ac1980f83fcf703d13a0fa9eb1a3576aa7fb7a8983bdbf24ae4d141715",
-                   "assets/index-DP1KeyYN.css":  "cd60082ea11b350ec7c275c5fb50a494b3fca6b7c12dee8c0a8299bad4408209",
+                   "assets/demoData-ZwoUl3DB.js":  "c3b889090e63d812086ca8754748a2ba9d368ec9eba90d8987052e67d834b469",
+                   "assets/index-CST3n2di.js":  "8b848e9ae255b45bf654120ac885ef908847428c3639b7cdc36a19ab56a8f9ac",
+                   "assets/index-CVd53IAu.css":  "06620cfe6168ad220ef11a4c6624da597ba7d833e23c119575bd1156e09a7887",
                    "assets/validation-DWOrZIm_.js":  "dfada8054865bd1271cb6e8118cddbfaee2877a935358726da90563f511e126b",
                    "icon-192.png":  "ffb424c09d4572c4fae5d308de56aa6cfedb9488238bfb8cf4b0acc65423be24",
                    "icon-512.png":  "52fa4245177b000db59ddc75dbca0fab3e5f0f22734334485465f56e2492204d",
-                   "index.html":  "89c726f594a5d6de51eb195379fd827165ebb0633b545a7861558edb47f7280c",
+                   "index.html":  "a51f74f2a218897ba1e52db2dd794be9ad2638204afed95d79763eba61a5102e",
                    "manifest.webmanifest":  "7f9c3e45698710670482fe1568070dbec1b3b0117464aa02f74da167d0d20e29",
-                   "sw.js":  "e16cde1813fe252b3dc6401d052b90aea01372a30f9155359bc20c3c55c95b4d"
+                   "sw.js":  "542679fb7e9e73ada50343a6086aa653fb9b9e679528cc1b8372a3ac0aedbb1b"
                }
 }
