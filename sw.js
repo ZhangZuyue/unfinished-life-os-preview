@@ -1,5 +1,5 @@
-const version = "14623bb093997151d589"
-const files = ["index.html","assets/bricolage-grotesque-latin-ext-wght-normal-CcLUaPy7.woff2","assets/bricolage-grotesque-latin-wght-normal-DLoelf7F.woff2","assets/bricolage-grotesque-vietnamese-wght-normal-BUzh504Q.woff2","assets/demoData-CpRXPBMN.js","assets/index-DRQl6LV2.js","assets/index-g1hFWzpI.css","assets/validation-DWOrZIm_.js","icon-192.png","icon-512.png","manifest.webmanifest"]
+const version = "5bb1f1dcc78f61ab7a10"
+const files = ["index.html","assets/bricolage-grotesque-latin-ext-wght-normal-CcLUaPy7.woff2","assets/bricolage-grotesque-latin-wght-normal-DLoelf7F.woff2","assets/bricolage-grotesque-vietnamese-wght-normal-BUzh504Q.woff2","assets/demoData-Cy9FYkJn.js","assets/index-5I3okfMn.js","assets/index-B5Chj4WP.css","assets/validation-DWOrZIm_.js","icon-192.png","icon-512.png","manifest.webmanifest"]
 const scope = self.registration.scope
 const prefix = 'unfinished-shell:' + scope + ':'
 const cacheName = prefix + version
