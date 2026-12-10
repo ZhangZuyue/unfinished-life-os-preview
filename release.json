@@ -1,23 +1,23 @@
 {
     "sourceRepository":  "https://github.com/ZhangZuyue/unfinished-life-os",
     "sourceBranch":  "codex/claude-engineering",
-    "sourceSha":  "8d8cdb562b510677e549621c282bd95a4b0f828c",
+    "sourceSha":  "1b5382eb5fa0dfe7702f5c05f4c4f4788b847f95",
     "prototypeVersion":  "Claude final v14",
     "prototypeSha":  "32820aee7393d6b3224c20de5773f01dae15f006f34e51b5d82d3bb8bb641be9",
     "sha256":  {
                    "assets/bricolage-grotesque-latin-ext-wght-normal-CcLUaPy7.woff2":  "e808f16b56f84dc7933e498cc8a41d4a5cd853adc6eef154584baa5de1008b15",
                    "assets/bricolage-grotesque-latin-wght-normal-DLoelf7F.woff2":  "a97804dc9fbe5fc972a08018c5eda4dab7ef2346f64c57e61419d05e6de4ea1c",
                    "assets/bricolage-grotesque-vietnamese-wght-normal-BUzh504Q.woff2":  "33ae5254fa09938c5abef5f1acaf848c0303aa21e3eb5632edb7d434deb3f572",
-                   "assets/demoData-CvxAeunS.js":  "992650e20c6deca5d5f0b757425d00cb208bc103a9b15e7e9eef7b2d5d278667",
-                   "assets/index-CEWfs3g6.js":  "80bf23eaf3953430aef40f5cec1b7526dabc171bd561152980cd249ea47731bb",
-                   "assets/index-ZxUk5nji.css":  "1cff54ccf4b53dd77fbbed13b30c4e54c77fe65edd321eb01a8e963eadbd389a",
+                   "assets/demoData-Bs8wCy7k.js":  "32eeef3240daf14b9b295e7bd3c2a52855e27966298be59a38b992130f4c6d9b",
+                   "assets/index-BrkzWKBW.css":  "dce437b478bfa0e7b11235347b5a9e9ca17779f59873098f3bfc820c368de433",
+                   "assets/index-S4MWwDgQ.js":  "acae8168a26c877610e0269291f302b63446ec2b818086231a5092254a70822d",
                    "assets/rolldown-runtime-Dl_DZoUm.js":  "7a1c0346b11423c38dcbc809c9d58e8fe4ec9729b5485a68ba43b83bcbff0a89",
                    "assets/validation-DWOrZIm_.js":  "dfada8054865bd1271cb6e8118cddbfaee2877a935358726da90563f511e126b",
                    "assets/vendor-Bn_7whEK.js":  "2ef6486f561bc4923ec0379f4f756cd66f81dcf88fe070af06998a03efa09490",
                    "icon-192.png":  "ffb424c09d4572c4fae5d308de56aa6cfedb9488238bfb8cf4b0acc65423be24",
                    "icon-512.png":  "52fa4245177b000db59ddc75dbca0fab3e5f0f22734334485465f56e2492204d",
-                   "index.html":  "25e57dbef90125bb0efd7d0abe5cdf7818b8c6e192ce84191a36d7067204b3c1",
+                   "index.html":  "1902f3cc50a4438b68e7dbaf4fc61d6e2cc546dc2bbffc72a2d65042ea0a223e",
                    "manifest.webmanifest":  "7f9c3e45698710670482fe1568070dbec1b3b0117464aa02f74da167d0d20e29",
-                   "sw.js":  "7133d6ed29b830b6657daf5676bf78a180d05aac2919ae4dc21562128f39f5f3"
+                   "sw.js":  "9ddcfbdde7ff367f3ca8c6590c464d6decb0e302bbd7a918a99eb9e020c2fcf5"
                }
 }
