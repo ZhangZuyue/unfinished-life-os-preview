@@ -1,5 +1,5 @@
-const version = "bf3101d6a8f849f02b00"
-const files = ["index.html","assets/bricolage-grotesque-latin-ext-wght-normal-CcLUaPy7.woff2","assets/bricolage-grotesque-latin-wght-normal-DLoelf7F.woff2","assets/bricolage-grotesque-vietnamese-wght-normal-BUzh504Q.woff2","assets/demoData-Zdo9rsFv.js","assets/index-BnhZ1T59.js","assets/index-Br2USEPH.css","assets/rolldown-runtime-Dl_DZoUm.js","assets/validation-DWOrZIm_.js","assets/vendor-Bn_7whEK.js","icon-192.png","icon-512.png","manifest.webmanifest"]
+const version = "5c8c60df9c98a80dbcb8"
+const files = ["index.html","assets/bricolage-grotesque-latin-ext-wght-normal-CcLUaPy7.woff2","assets/bricolage-grotesque-latin-wght-normal-DLoelf7F.woff2","assets/bricolage-grotesque-vietnamese-wght-normal-BUzh504Q.woff2","assets/demoData-17WuI9BT.js","assets/index-Bq7ZTd71.css","assets/index-Djiv5ao-.js","assets/rolldown-runtime-Dl_DZoUm.js","assets/validation-DWOrZIm_.js","assets/vendor-Bn_7whEK.js","icon-192.png","icon-512.png","manifest.webmanifest"]
 const scope = self.registration.scope
 const prefix = 'unfinished-shell:' + scope + ':'
 const cacheName = prefix + version
@@ -17,6 +17,17 @@ self.addEventListener('install', event => {
 // The page asks a waiting release to take over when the user accepts the update prompt.
 self.addEventListener('message', event => {
   if (event.data?.type === 'skip-waiting') self.skipWaiting()
+})
+
+// Tapping a reminder brings the open app forward, or opens it.
+self.addEventListener('notificationclick', event => {
+  event.notification.close()
+  event.waitUntil((async () => {
+    const windows = await self.clients.matchAll({ type: 'window', includeUncontrolled: true })
+    const open = windows.find(client => client.url.startsWith(scope))
+    if (open) return open.focus()
+    return self.clients.openWindow(scope)
+  })())
 })
 
 self.addEventListener('activate', event => {
