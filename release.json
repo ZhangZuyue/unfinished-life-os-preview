@@ -1,23 +1,30 @@
 {
     "sourceRepository":  "https://github.com/ZhangZuyue/unfinished-life-os-source",
     "sourceBranch":  "codex/claude-engineering",
-    "sourceSha":  "57b46a644da2a8f6b3921cd6871adf532f0ffab6",
+    "sourceSha":  "5d043bc36d1fdf391afaa137da94065f338fecc0",
     "prototypeVersion":  "Claude final v14",
     "prototypeSha":  "32820aee7393d6b3224c20de5773f01dae15f006f34e51b5d82d3bb8bb641be9",
     "sha256":  {
                    "assets/bricolage-grotesque-latin-ext-wght-normal-CcLUaPy7.woff2":  "e808f16b56f84dc7933e498cc8a41d4a5cd853adc6eef154584baa5de1008b15",
                    "assets/bricolage-grotesque-latin-wght-normal-DLoelf7F.woff2":  "a97804dc9fbe5fc972a08018c5eda4dab7ef2346f64c57e61419d05e6de4ea1c",
                    "assets/bricolage-grotesque-vietnamese-wght-normal-BUzh504Q.woff2":  "33ae5254fa09938c5abef5f1acaf848c0303aa21e3eb5632edb7d434deb3f572",
-                   "assets/demoData-BDv1M6Xl.js":  "e5d13fedc434a77c76c814755557abd9e0b4c511bcaa059db4235b2084785d1a",
-                   "assets/index-Cd8LLjxS.css":  "4fd5e394ee045536da02fdd4afb4feca2e53e72fbe8600bbe430e913e6c8985c",
-                   "assets/index-DsQZPF4r.js":  "be02447f098bdca3291e1f3df0d425e4e67b52186658ac4ac16803efb6dca160",
-                   "assets/rolldown-runtime-Dl_DZoUm.js":  "7a1c0346b11423c38dcbc809c9d58e8fe4ec9729b5485a68ba43b83bcbff0a89",
+                   "assets/demoData-BLp-WUHy.js":  "267efde0e779645f7efe807ad272ed9cf345cf2511a2512d1c747e1af955bc17",
+                   "assets/index-B9b4GAF5.css":  "54c3a3941aace52a200e01a34e506974ea381b02bf523bb45bb4ff152f2e08e1",
+                   "assets/index-CwzdJ_KP.js":  "f18387a711c75a5004f0a4f6a566e6e95738126505024a5b0a3d8e00ff81ae25",
+                   "assets/nativePlugins-CoIT-bRt.js":  "b4b6d21e86f7cab51200ce0b04df0742bf7abaaabe2a54c7d0f31ea15cc9728b",
+                   "assets/rolldown-runtime-BLXQ4ufn.js":  "a48dc314a578fa826f7bf2a99d74dd7a1459021e1a723eaf44bf290ec0e676d6",
                    "assets/validation-DWOrZIm_.js":  "dfada8054865bd1271cb6e8118cddbfaee2877a935358726da90563f511e126b",
-                   "assets/vendor-Bn_7whEK.js":  "2ef6486f561bc4923ec0379f4f756cd66f81dcf88fe070af06998a03efa09490",
+                   "assets/vendor-7A50_Bld.js":  "f39e8495b45090dc1c0f1b067ff6cc7792d319c91329340a50650b2aca1fddec",
+                   "assets/web-CwkM-Pwj.js":  "068a017d1dbec55cbf1b3ae57d745fbb0d0a25a335d9e113a008c9abb48005f9",
+                   "assets/web-DbJzpKhm.js":  "e6b6d6a47c185ec22e1707e2b98243df642a4996e21e22678827a098167521a3",
+                   "assets/web-DtgkMoUr.js":  "ed3ae84178fb8cbf76abbf3db1b90a0588f0e679b7fe7b6f0f8a1150f890b750",
+                   "assets/web-JEkLL2Fr.js":  "bc087e7468b8ddd00fc68b78f2dda434b07641c343e987824318e413f1e37845",
+                   "assets/web-xgfIYFog.js":  "a596060b401e2c6a35c8d7c971230c07fff4e0ec5b14cfa514678702e84e6cbc",
+                   "chime.wav":  "e098df41a5b401412bd3706b74ca51fefecce27099e4bf9d444dc29e2ee3d348",
                    "icon-192.png":  "ffb424c09d4572c4fae5d308de56aa6cfedb9488238bfb8cf4b0acc65423be24",
                    "icon-512.png":  "52fa4245177b000db59ddc75dbca0fab3e5f0f22734334485465f56e2492204d",
-                   "index.html":  "52ea5cc7d050fd85c51e376860ee0eff88ec13c05bc8ca61832e440f4a99a0c3",
+                   "index.html":  "84ec55457e1817a610240efad4a430778ead06de8c226f8ccd53d02911b012a0",
                    "manifest.webmanifest":  "7f9c3e45698710670482fe1568070dbec1b3b0117464aa02f74da167d0d20e29",
-                   "sw.js":  "e633ed0dc4a812fa657ce3697d0dd9cc3b05ee3b679c7c31a2754ae54e24add0"
+                   "sw.js":  "0bb8eba16d8cb8724861ced1b73bd835e06a39ed449e9acafbcaea15ae8b93fc"
                }
 }
