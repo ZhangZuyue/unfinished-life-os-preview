@@ -1,5 +1,5 @@
-const version = "6815f892e97033598663"
-const files = ["index.html","assets/bricolage-grotesque-latin-ext-wght-normal-CcLUaPy7.woff2","assets/bricolage-grotesque-latin-wght-normal-DLoelf7F.woff2","assets/bricolage-grotesque-vietnamese-wght-normal-BUzh504Q.woff2","assets/demoData-DbwuZhLY.js","assets/index-Dd1ZlLxj.js","assets/index-XD1k1Rr9.css","assets/nativePlugins-BwZqeU_x.js","assets/rolldown-runtime-BLXQ4ufn.js","assets/validation-DWOrZIm_.js","assets/vendor-pPfJ08-K.js","assets/web-85nkJ19q.js","assets/web-BewHdl-J.js","assets/web-BsNsW5pP.js","assets/web-DV3VO5KW.js","assets/web-Dnai4YQ9.js","chime.wav","icon-192.png","icon-512.png","manifest.webmanifest"]
+const version = "5a3972ee14e0a24f1a14"
+const files = ["index.html","assets/bricolage-grotesque-latin-ext-wght-normal-CcLUaPy7.woff2","assets/bricolage-grotesque-latin-wght-normal-DLoelf7F.woff2","assets/bricolage-grotesque-vietnamese-wght-normal-BUzh504Q.woff2","assets/demoData-j12O8462.js","assets/index-D8SPK8Xb.css","assets/index-DCaJ-YMM.js","assets/nativePlugins-BUCWQ6nu.js","assets/rolldown-runtime-BLXQ4ufn.js","assets/validation-DWOrZIm_.js","assets/vendor-pPfJ08-K.js","assets/web-BS0-5_DH.js","assets/web-BT9ZaLpI.js","assets/web-BZeqgYTA.js","assets/web-CM7bzr6I.js","assets/web-xD_2D46G.js","chime.wav","icon-192.png","icon-512.png","manifest.webmanifest"]
 const scope = self.registration.scope
 const prefix = 'unfinished-shell:' + scope + ':'
 const cacheName = prefix + version
